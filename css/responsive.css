@@ -1,0 +1,320 @@
+@media (min-width: 1366px) and (max-width: 1373px) { 
+   .container { max-width:97% !important;}
+ }
+
+ @media (min-width:1200px) and (max-width: 1400px) { 
+   .client-block{width: 240px;}
+   .service-item .contant{padding: 15px 25px 18px 25px;}
+ }
+
+ @media (min-width:1200px) and (max-width: 1300px) { 
+ .balck-white-bg::before {
+   margin: -160px 0 0 0;}
+
+   .top-area {
+      width: 100%;
+      padding: 150px 0 0 0;
+    }
+
+   h1 {
+     font-size: 90px;
+   }
+   h2 {
+      font-size: 60px;
+    }
+
+   .top-section {
+      min-height: 1100px;
+      background-size: 100%;
+    }
+    .service-item .icon {
+      width: 55px;
+      height: 55px;}
+      .service-item:hover .icon .in{width: 60px;
+         height: 60px;left: 10px; top: 23px;}
+         .service-item .icon svg {
+            width: 32px;
+          }
+
+ }
+
+
+ @media (min-width:992px) and (max-width: 1199px) {
+   .top-area h1 {
+      font-size: 80px;
+    }
+    .hero-img img{width:600px;}
+    .hero-img{margin: -400px 0 0 0;}
+    .top-banner-text {
+      margin: -290px auto 0;
+    }
+    .top-section{min-height: 1170px;}
+  }
+
+@media (min-width: 1401px) {
+  
+}
+
+/* ==========================================================================
+    (Medium Desktop, 1400px and up)*
+    ========================================================================== */
+@media (min-width: 768px) {
+
+   .desk-show{visibility: visible;}
+ 
+
+}
+
+@media (max-width: 768px) {
+   
+   .mob-hide{visibility: hidden;display: none;}
+   .inner-connection{min-height: auto;}
+   .partnership-block::before {
+    content: "";
+    background: url(../img/yellow-curve2.webp) no-repeat top;
+    background-size: auto;
+    background-size: auto;
+    background-size: 1340px;
+    height: 57px;
+    width: 100%;
+    display: block;
+    position: absolute;
+    margin: -60px 0 0 0;
+  }
+
+
+}
+ 
+ 
+/* ==========================================================================
+   *Medium devices (tablets, 1200px and down)*
+   ========================================================================== */
+@media (max-width: 1200px) {
+
+}
+ 
+ 
+/* ==========================================================================
+   *Medium devices (tablets, 991px and down)*
+   ========================================================================== */
+ @media (max-width: 991px) {
+   
+   
+ }
+ 
+ 
+/* ==========================================================================
+   *Small devices (landscape phones, less than 768px)*
+   ========================================================================== */ 
+@media (max-width: 767px) {
+  
+   h1 {
+      font-size: 60px;
+    }
+    p {
+      font-size: 16px;
+    }
+    .hero-img img{width: 100%;}
+    .top-banner-text{text-align: center; margin: 0px;}
+    .hero-img{margin: -340px 0 0 0;}
+    h2 {
+      font-size: 35px;
+      font-weight: bold;
+    }
+    .captions{margin-bottom: 25px;}
+    .client-block{width: 125px; height: 125px; padding: 10PX;}
+    .auto-scorling {
+      margin: 40px 0 0 0;
+    }
+    .black-bg {
+      padding: 85PX 0 40PX 0;
+    }
+    .service-item .hed .hed-text{padding: 30px 10px 0 45px;}
+    .service-item{min-height: 295px;}
+    
+    .service-item .contant{padding: 25px 25px 0 25px;}
+    .service-item .icon {
+      width: 85px;
+      height: 85px;}
+      .yellow-block::before{height: 83px;margin: -80px 0 0 0;}
+
+      #tabs ul li {
+         display: inline-block;
+         margin: 0 10px 15px;
+         padding: 0 0 0 0;
+       }
+       .technologies-tabs {
+         padding: 40px 0 0 0;
+       }
+       .line-box{height: 1px;}
+       .ui-state-active::after{height: 3px;}
+       .hvr-underline-from-center::before{height: 3px; bottom: 0;}
+       .ui-state-active::after{bottom: 0;}
+       .mobile-dev{padding: 30px 0;}
+       .technologie-item .logo{width: 100px; height: 100px; box-shadow: none;}
+       .technologie-item .logo img {
+         width: 55px;
+       }
+       
+       .technologie-item h5 {
+         margin-top: 20px;
+         font-size: 16px;
+       }
+
+       
+  .mobile-dev .owl-dots {
+   margin: 10px auto;
+   text-align: center;
+ }
+ .mobile-dev .owl-dot {
+   background-color: var(--grey) !important;
+   width: 10px;
+   height: 10px;
+   margin: 5px 10px !important;
+   border-radius: 50%;
+   display: inline-block;
+   border: none;
+ }
+ 
+ .mobile-dev .owl-dot.active {
+   background-color: var(--primary-color) !important; /* Active dot color */
+ }
+ ul.list-style1 li{text-align: left; font-size: 16px;}
+ .counting-block {
+   display: block;
+   position: relative;
+ }
+ .girl-box {
+   position: relative;
+   bottom: 0;
+   left: 0;
+   right: 0;
+   text-align: center;
+ }
+ .counting-area{width: 100%; height: 100%;}
+ .counting-area .number {
+   width: 100%;
+   color: var(--white);
+   float: right;
+ }
+
+ .industries-slide{border: none; padding: 20px 0;}
+ .girl-box img {
+   bottom: -8px;
+   position: relative;
+   width: 230px;
+ }
+ .industries-block {
+   margin-top:35px;
+   padding: 35px 0 0 0;
+ }
+ .footer-inner::before{background-size: auto;}
+ .footer-inner{padding: 50px 0 50px 0;}
+ .footer-inner::before{margin: -78px 0 0 0; display: none;}
+ .primary-btn{font-size: 14px;}
+ .spacing-pb-150 {
+   padding-bottom: 80px;
+ }
+ .balck-white-bg::before {
+   margin: -100px 0 0 0;
+ }
+ 
+ .partnership-block {
+  padding: 60px 0 100px 0;
+}
+ .balck-white-bg{padding: 80px 0 40px 0;}
+ .footer-inner::before{height: 45px;}
+ .case-studies-item .title h3{font-size: 20px;}
+ .case-studies-item .title{padding: 20px;}
+
+
+
+
+    
+ .industry-slider .owl-dots {
+   margin: 10px auto;
+   text-align: center;
+ }
+ .industry-slider .owl-dot {
+   background-color: var(--grey) !important;
+   width: 10px;
+   height: 10px;
+   margin: 5px 10px !important;
+   border-radius: 50%;
+   display: inline-block;
+   border: none;
+ }
+ 
+ .industry-slider .owl-dot.active {
+   background-color: var(--primary-color) !important; /* Active dot color */
+ }
+
+
+
+ .service-slider .owl-dots {
+   margin: 10px auto;
+   text-align: center;
+ }
+ .service-slider .owl-dot {
+   background-color: var(--grey) !important;
+   width: 10px;
+   height: 10px;
+   margin: 5px 10px !important;
+   border-radius: 50%;
+   display: inline-block;
+   border: none;
+ }
+ 
+ .service-slider .owl-dot.active {
+   background-color: var(--primary-color) !important; /* Active dot color */
+ }
+ .top-section{min-height: 980px;}
+ .map{width: 100%; background-size:400px; height: 300px;}
+
+ .popup {
+  min-width: 245px;
+  padding: 17px;
+}
+.pin{width: 22px; height: 22px;}
+.popup h3 {
+  font-size: 20px;
+  margin-bottom: 0px;
+}
+.popup p {
+  color: var(--grey);
+  font-size: 15px;
+}
+.pin-block-uk{left: 10px !important; right: 10px !important;}
+.footer-inner {
+  background: url(../img/hoplon-text.webp) -4px 16px no-repeat;
+    background-size: auto;
+  padding: 100px 0 80px 0;
+  background-size: 100%;
+}
+}
+
+/* ==========================================================================
+   *Extra small devices (portrait phones, less than 576px)*
+   ========================================================================== */ 
+@media (max-width: 575px) {
+   
+}
+
+
+/* ==========================================================================
+   *Extra small devices (portrait phones, less than 480px)*
+   ========================================================================== */ 
+@media (max-width:451px) { 
+   h1 {
+      font-size: 50px;
+    }
+   
+}
+
+@media (min-width: 576px) {
+  .modal-dialog {
+    max-width: 700px;
+    margin-right: auto;
+    margin-left: auto;
+  }
+}
