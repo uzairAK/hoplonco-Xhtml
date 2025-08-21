@@ -200,6 +200,8 @@ focus {
 	overflow: hidden;
 	font-weight: 600;
 	font-size: 18px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 88%;
 }
 
 .primary-btn:before {
@@ -271,6 +273,18 @@ focus {
 
 
 
+/* fixes */
+
+.hoplon-logo img {
+  width: 80%;
+}
+
+
+
+
+
+
+
 .captions {
   border-radius: 100px;
   border: 1px dashed #bab8b8;
@@ -331,8 +345,8 @@ focus {
   width: 100%;
   padding: 90px 0 0 0;
 }
-.top-area h1{text-align: center; font-weight: bold;}
-.top-area h1 span{color: var(--primary-color);}
+.top-area h1{text-align: center; font-weight: bold;letter-spacing: -5px;}
+ span{color: var(--primary-color);}
 .top-area h1 span.block{display: block;}
 
 
@@ -377,6 +391,41 @@ focus {
 .black-bg:before{content: ""; position: absolute; top: 0; width: 100%; height: 158px; background: url(../img/round-curve.webp) no-repeat; background-size: 100%;}
 .black-bg{background: var(--black) url(../img/round.webp) fixed; padding: 200px 0 85px 0; position: relative; }
 .black-bg h2{color: var(--white);}  
+
+.contant {
+  max-height: 160px;
+  overflow-y: auto;        /* Hide overflow initially */
+  padding-right: 10px;     /* Give space so text doesn't overlap scrollbar */
+  transition: all 0.3s ease;
+}
+
+.service-item.no-svg:hover .icon svg  {
+    filter: brightness(0) invert(0);
+}
+
+/* On hover: show scrollbar */
+/* .contant:hover {
+  overflow-y: auto;
+} */
+
+/* Custom scrollbar styling (WebKit browsers: Chrome, Edge, Safari) */
+.contant::-webkit-scrollbar {
+  width: 6px;
+}
+
+.contant::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+  border-radius: 10px;
+}
+
+.contant::-webkit-scrollbar-thumb {
+  background: #888; 
+  border-radius: 10px;
+}
+
+.contant::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
 
 .service-item{width: 100%; height: 100%; background-size: 100%;	 position: relative; margin-top: 25px;   opacity: 1;
   transition: opacity .5s ease-out;
@@ -459,6 +508,16 @@ focus {
 	-o-transition: all ease-out .3s;}
 .service-item .bottom{background:url(../img/box-bottom-shape.webp) bottom no-repeat; width: 100%; height:39px; background-size: 100%;}
  .service-item:hover .hed,  .service-item:hover .bottom  {background: var(--white);}
+
+
+ @keyframes floatUp {
+  0% { transform: translateY(20px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.service-item.animate {
+  animation: floatUp 0.5s ease-out forwards;
+}
 
  .yellow-block{background: #ffffff;
   background: linear-gradient(0deg, rgba(255, 255, 255, 1) 0%, rgba(246, 255, 210, 1) 100%);}
